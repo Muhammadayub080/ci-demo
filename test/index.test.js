@@ -3,7 +3,7 @@ const assert = require('node:assert');
 const { sum, multiply, subtract } = require('../index');
 
 test('sum 2 + 3 = 5', () => {
-  assert.strictEqual(sum(2, 3), 6);
+  assert.strictEqual(sum(2, 3), 5);
 });
 
 test('multiply 4 * 5 = 20', () => {
