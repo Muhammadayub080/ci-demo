@@ -8,6 +8,10 @@ function multiply(a, b) {
   return a * b;
 }
 
+function subtract(a, b) {
+  return a - b;
+}
+
 function getSecret() {
   const secret = process.env.JWT_SECRET;
   if (!secret) throw new Error('JWT_SECRET topilmadi');
@@ -22,4 +26,4 @@ function verifyToken(token) {
   return jwt.verify(token, getSecret());
 }
 
-module.exports = { sum, multiply, signToken, verifyToken };
+module.exports = { sum, multiply, subtract, signToken, verifyToken };
